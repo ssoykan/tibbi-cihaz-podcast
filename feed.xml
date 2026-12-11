@@ -15,7 +15,29 @@
     <image><url>https://ssoykan.github.io/tibbi-cihaz-podcast/cover.png</url><title>Zibidi – Tıbbi Cihaz Sohbetleri</title><link>https://ssoykan.github.io/tibbi-cihaz-podcast/</link></image>
     <itunes:category text="Science"/>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
-    <lastBuildDate>Mon, 16 Nov 2026 22:59:55 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:08:05 +0300</lastBuildDate>
+    <item>
+      <title>Linac – Bölüm 2: Işın Şekillendirme ve Görüntüleme (IGRT)</title>
+      <description>Çok yapraklı kolimatör (MLC) mekaniği ve dozimetrisi, Elekta Agility ile Varian Millennium/HD120 karşılaştırması, 3D-CRT, IMRT ve VMAT teknikleri, EPID ve kV-CBCT görüntüleme, 6DoF masa, yüzey kılavuzlu radyoterapi (SGRT) ve solunum hareketi yönetimi.</description>
+      <itunes:summary>Çok yapraklı kolimatör (MLC) mekaniği ve dozimetrisi, Elekta Agility ile Varian Millennium/HD120 karşılaştırması, 3D-CRT, IMRT ve VMAT teknikleri, EPID ve kV-CBCT görüntüleme, 6DoF masa, yüzey kılavuzlu radyoterapi (SGRT) ve solunum hareketi yönetimi.</itunes:summary>
+      <enclosure url="https://ssoykan.github.io/tibbi-cihaz-podcast/episodes/2026-12-11-linac-bolum-2.mp3" length="5220446" type="audio/mpeg"/>
+      <guid isPermaLink="false">tibbi-cihaz-podcast-2026-12-11-linac-bolum-2</guid>
+      <pubDate>Fri, 11 Dec 2026 14:15:00 +0300</pubDate>
+      <itunes:duration>10:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Linac – Bölüm 1: Fizik ve Işın Üretimi</title>
+      <description>Klasik C-kollu lineer hızlandırıcıların iç yapısı: elektron tabancası (diyot/triyot), magnetron ve klystron karşılaştırması, duran ve yürüyen dalga hızlandırıcı yapıları, bükme mıknatısı tasarımları, düzleştirici filtre ve FFF ışınlar, iyon odaları, ışın yönlendirme, vakum ve soğutma.</description>
+      <itunes:summary>Klasik C-kollu lineer hızlandırıcıların iç yapısı: elektron tabancası (diyot/triyot), magnetron ve klystron karşılaştırması, duran ve yürüyen dalga hızlandırıcı yapıları, bükme mıknatısı tasarımları, düzleştirici filtre ve FFF ışınlar, iyon odaları, ışın yönlendirme, vakum ve soğutma.</itunes:summary>
+      <enclosure url="https://ssoykan.github.io/tibbi-cihaz-podcast/episodes/2026-12-11-linac-bolum-1.mp3" length="12262431" type="audio/mpeg"/>
+      <guid isPermaLink="false">tibbi-cihaz-podcast-2026-12-11-linac-bolum-1</guid>
+      <pubDate>Fri, 11 Dec 2026 14:10:00 +0300</pubDate>
+      <itunes:duration>25:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Koklear implant: çalışma mantığı, bileşenler, bakım ve yönetim</title>
       <description>Koklear implant: çalışma mantığı, dış ses işlemcisi ve iç implant bileşenleri, sistem tipleri, bakım ve sorun giderme, yönetim konuları. Kaynaklar: Zeng ve ark. IEEE Rev Biomed Eng 2008 koklear implant sistem tasarımı, Cochlear Nucleus 8 ses işlemcisi kullanım kılavuzu, NIDCD koklear implant bilgi notu, DSÖ tıbbi cihaz bakım programı.</description>

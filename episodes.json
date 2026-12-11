@@ -1,5 +1,21 @@
 [
  {
+  "slug": "2026-12-11-linac-bolum-2",
+  "title": "Linac – Bölüm 2: Işın Şekillendirme ve Görüntüleme (IGRT)",
+  "desc": "Çok yapraklı kolimatör (MLC) mekaniği ve dozimetrisi, Elekta Agility ile Varian Millennium/HD120 karşılaştırması, 3D-CRT, IMRT ve VMAT teknikleri, EPID ve kV-CBCT görüntüleme, 6DoF masa, yüzey kılavuzlu radyoterapi (SGRT) ve solunum hareketi yönetimi.",
+  "bytes": 5220446,
+  "duration": "10:52",
+  "pubdate": "Fri, 11 Dec 2026 14:15:00 +0300"
+ },
+ {
+  "slug": "2026-12-11-linac-bolum-1",
+  "title": "Linac – Bölüm 1: Fizik ve Işın Üretimi",
+  "desc": "Klasik C-kollu lineer hızlandırıcıların iç yapısı: elektron tabancası (diyot/triyot), magnetron ve klystron karşılaştırması, duran ve yürüyen dalga hızlandırıcı yapıları, bükme mıknatısı tasarımları, düzleştirici filtre ve FFF ışınlar, iyon odaları, ışın yönlendirme, vakum ve soğutma.",
+  "bytes": 12262431,
+  "duration": "25:32",
+  "pubdate": "Fri, 11 Dec 2026 14:10:00 +0300"
+ },
+ {
   "slug": "2026-11-17-koklear-implant",
   "title": "Koklear implant: çalışma mantığı, bileşenler, bakım ve yönetim",
   "desc": "Koklear implant: çalışma mantığı, dış ses işlemcisi ve iç implant bileşenleri, sistem tipleri, bakım ve sorun giderme, yönetim konuları. Kaynaklar: Zeng ve ark. IEEE Rev Biomed Eng 2008 koklear implant sistem tasarımı, Cochlear Nucleus 8 ses işlemcisi kullanım kılavuzu, NIDCD koklear implant bilgi notu, DSÖ tıbbi cihaz bakım programı.",
